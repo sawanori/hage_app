@@ -1,0 +1,36 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# next.js
+.next/
+out/
+
+# nestjs / build
+dist/
+build/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# supabase local
+supabase/.temp/
+supabase/.branches/
+
+# claude local settings
+.claude/settings.local.json
+
+# os / editor
+.DS_Store
+*.log
